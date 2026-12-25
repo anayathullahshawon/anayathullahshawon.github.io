@@ -2,552 +2,673 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101329">
 
-  <title>Anayath Ullah Shawon | এনায়েত উল্লাহ সাওন </title>
-  <meta name="description" content="এনায়েত উল্লাহ শাওনের ব্যক্তিগত ওয়েবসাইট। শিক্ষা, প্রযুক্তি, আগ্রহ ও ফুটবল সম্পর্কিত তথ্য।">
-  <meta name="author" content="Anayath Ullah Shawon">
-  <meta name="theme-color" content="#090e0c">
+<meta name="description" content="Anayath Ullah Shawon - Personal Website, Biography, Education, Football, Technology and Projects.">
 
-  <link rel="canonical" href="https://anayathullahshawon.github.io/">
+<title>Anayath Ullah Shawon | এনায়েত উল্লাহ সাওন </title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --dark:#101329;
+    --white:#ffffff;
+    --text:#202438;
+}
+
+body{
+    font-family:'Hind Siliguri',sans-serif;
+    background:#f3f4fa;
+    color:#202438;
+    line-height:1.85;
+}
+
+/* HERO SECTION */
+
+header{
+    min-height:440px;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:75px 20px;
+    color:white;
+
+    background:
+    radial-gradient(circle at 15% 20%,#6338b9 0%,transparent 35%),
+    radial-gradient(circle at 85% 80%,#087eaa 0%,transparent 35%),
+    linear-gradient(135deg,#090e24,#171538,#101d43);
+}
+
+header::before{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:50%;
+    top:-180px;
+    right:-80px;
+}
+
+header::after{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:50%;
+    bottom:-130px;
+    left:-70px;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.profile-img{
+    width:155px;
+    height:155px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid rgba(255,255,255,.9);
+    box-shadow:0 0 35px rgba(117,108,255,.55);
+    margin-bottom:20px;
+}
+
+header h1{
+    font-family:'Outfit','Hind Siliguri',sans-serif;
+    font-size:35px;
+    font-weight:800;
+    letter-spacing:.5px;
+    margin-bottom:8px;
+}
+
+header .subtitle{
+    font-size:16px;
+    color:#d9ddff;
+}
+
+.hero-tag{
+    display:inline-block;
+    margin-top:18px;
+    padding:7px 19px;
+    border:1px solid rgba(255,255,255,.3);
+    border-radius:30px;
+    background:rgba(255,255,255,.09);
+    font-size:13px;
+    letter-spacing:1px;
+}
+
+/* NAVIGATION */
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(13,17,43,.96);
+    backdrop-filter:blur(15px);
+    padding:12px 8px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+nav a{
+    display:inline-block;
+    text-decoration:none;
+    color:#e5e7ff;
+    font-size:13px;
+    padding:6px 12px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#6557d8;
+    color:white;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+    max-width:900px;
+    margin:40px auto;
+    padding:0 17px;
+}
+
+/* SECTION DESIGN */
+
+section{
+    position:relative;
+    overflow:hidden;
+    padding:29px;
+    margin-bottom:28px;
+    border-radius:20px;
+    box-shadow:0 9px 30px rgba(25,30,70,.09);
+    color:#202438;
+    border:1px solid rgba(255,255,255,.8);
+    transition:transform .3s,box-shadow .3s;
+}
+
+section:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 35px rgba(25,30,70,.13);
+}
+
+section h2{
+    font-size:23px;
+    font-weight:700;
+    margin-bottom:19px;
+    padding-bottom:11px;
+    border-bottom:1px solid rgba(30,35,70,.15);
+}
+
+section h3{
+    font-size:17px;
+    margin-bottom:6px;
+}
+
+section p,section li{
+    font-size:15px;
+}
+
+section ul{
+    padding-left:23px;
+}
+
+/* UNIQUE SECTION COLORS */
+
+.s1{
+    background:linear-gradient(135deg,#e0f2fe,#dbeafe,#ede9fe);
+}
+
+.s2{
+    background:linear-gradient(135deg,#dcfce7,#ccfbf1,#d1fae5);
+}
+
+.s3{
+    background:linear-gradient(135deg,#fff7d6,#ffedd5,#fde7c7);
+}
+
+.s4{
+    background:linear-gradient(135deg,#f3e8ff,#e9d5ff,#ddd6fe);
+}
+
+.s5{
+    background:linear-gradient(135deg,#ffe4e6,#fce7f3,#fbcfe8);
+}
+
+.s6{
+    background:linear-gradient(135deg,#e0e7ff,#c7d2fe,#dbeafe);
+}
+
+.s7{
+    background:linear-gradient(135deg,#ccfbf1,#cffafe,#d1fae5);
+}
+
+.s8{
+    background:linear-gradient(135deg,#ffedd5,#fed7aa,#fef3c7);
+}
+
+.s9{
+    background:linear-gradient(135deg,#e5e7eb,#dbeafe,#e0e7ff);
+}
+
+.s10{
+    background:linear-gradient(135deg,#fae8ff,#f5d0fe,#ede9fe);
+}
+
+/* INNER CARDS */
+
+.item{
+    background:rgba(255,255,255,.53);
+    border:1px solid rgba(255,255,255,.7);
+    border-radius:14px;
+    padding:16px;
+    margin:13px 0;
+    transition:.3s;
+}
+
+.item:hover{
+    background:rgba(255,255,255,.8);
+    transform:translateX(3px);
+}
+
+strong{
+    color:#171a35;
+}
+
+/* FOOTER */
+
+footer{
+    background:
+    radial-gradient(circle at 15% 0%,#393077,transparent 40%),
+    linear-gradient(135deg,#0b1025,#151b3b);
+    color:#fff;
+    text-align:center;
+    padding:40px 15px;
+}
+
+footer .footer-name{
+    font-family:'Outfit',sans-serif;
+    font-size:23px;
+    font-weight:800;
+}
+
+footer p{
+    font-size:13px;
+    margin:5px;
+    color:#d6dcf7;
+}
+
+.footer-line{
+    width:65px;
+    height:3px;
+    margin:14px auto;
+    background:linear-gradient(90deg,#8b5cf6,#38bdf8);
+    border-radius:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+    header{
+        min-height:390px;
+        padding:60px 15px;
     }
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #090e0c;
-      color: #f8fafc;
-      line-height: 1.7;
-      overflow-x: hidden;
+    header h1{
+        font-size:27px;
     }
 
-    /* Premium Hero Section */
-
-    header {
-      min-height: 48vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 45px 20px;
-      background:
-        radial-gradient(ellipse at 15% 20%, #14532d77, transparent 45%),
-        radial-gradient(ellipse at 85% 80%, #b48a3940, transparent 40%),
-        linear-gradient(135deg, #090e0c, #14231b, #080d0b);
-      position: relative;
-      overflow: hidden;
-      border-bottom: 1px solid #c5a35a55;
+    .profile-img{
+        width:130px;
+        height:130px;
     }
 
-    header::before,
-    header::after {
-      content: "";
-      position: absolute;
-      width: 240px;
-      height: 240px;
-      border-radius: 50%;
-      filter: blur(100px);
-      opacity: .25;
-      animation: float 8s ease-in-out infinite alternate;
+    nav{
+        padding:9px 3px;
     }
 
-    header::before {
-      background: #22c55e;
-      top: -100px;
-      left: -70px;
+    nav a{
+        font-size:11px;
+        padding:5px 8px;
     }
 
-    header::after {
-      background: #d4af37;
-      bottom: -110px;
-      right: -70px;
+    .container{
+        margin:23px auto;
+        padding:0 11px;
     }
 
-    .hero {
-      position: relative;
-      z-index: 1;
-      animation: appear 1.2s ease;
-      max-width: 850px;
+    section{
+        padding:19px;
+        border-radius:16px;
+        margin-bottom:20px;
     }
 
-    .hero-label {
-      display: inline-block;
-      color: #d4af37;
-      border: 1px solid #d4af3766;
-      padding: 5px 17px;
-      border-radius: 30px;
-      font-size: 13px;
-      letter-spacing: 1px;
-      margin-bottom: 17px;
-      background: #d4af3710;
+    section h2{
+        font-size:20px;
     }
 
-    .hero h1 {
-      color: #e5c46b;
-      font-size: clamp(32px, 7vw, 62px);
-      line-height: 1.25;
-      margin-bottom: 12px;
-      text-shadow: 0 0 25px #d4af3733;
+    section p,section li{
+        font-size:14px;
     }
-
-    .hero h2 {
-      font-size: 21px;
-      color: #f1f5f9;
-      font-weight: 400;
-    }
-
-    .hero p {
-      margin-top: 12px;
-      color: #b8c4ba;
-      font-size: 15px;
-    }
-
-    /* Navigation */
-
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: #090e0cf2;
-      backdrop-filter: blur(15px);
-      border-bottom: 1px solid #d4af3744;
-      padding: 10px 8px;
-      text-align: center;
-    }
-
-    nav a {
-      color: #f1f5f9;
-      text-decoration: none;
-      margin: 5px 12px;
-      display: inline-block;
-      font-weight: bold;
-      font-size: 14px;
-      transition: .3s;
-    }
-
-    nav a:hover {
-      color: #e5c46b;
-      transform: translateY(-2px);
-    }
-
-    /* Main Content */
-
-    main {
-      max-width: 1100px;
-      margin: auto;
-      padding: 10px 16px;
-    }
-
-    section {
-      margin: 20px 0;
-      padding: 25px 22px;
-      border-radius: 19px;
-      border: 1px solid #ffffff35;
-      box-shadow: 0 10px 30px #0005;
-      position: relative;
-      overflow: hidden;
-      animation: appear 1s ease both;
-    }
-
-    section h2 {
-      font-size: 25px;
-      margin-bottom: 15px;
-      border-bottom: 1px solid #ffffff55;
-      padding-bottom: 9px;
-    }
-
-    #about {
-      background: linear-gradient(135deg, #172b25, #1d4032, #18352d);
-      border-color: #6ee7b766;
-    }
-
-    #education {
-      background: linear-gradient(135deg, #172b24, #164e3b, #14532d);
-      border-color: #86efac77;
-    }
-
-    #interests {
-      background: linear-gradient(135deg, #332416, #70451c, #493018);
-      border-color: #d6a75d88;
-    }
-
-    #football {
-      background: linear-gradient(135deg, #142d25, #174b36, #12372d);
-      border-color: #a3d9a577;
-    }
-
-    /* Cards */
-
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 13px;
-      margin-top: 15px;
-    }
-
-    .card {
-      background: #ffffff12;
-      border: 1px solid #ffffff45;
-      border-radius: 15px;
-      padding: 17px;
-      backdrop-filter: blur(10px);
-      transition: transform .3s ease, box-shadow .3s ease;
-      animation: appear .8s ease both;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px #0005;
-      border-color: #e5c46b99;
-    }
-
-    .card h3 {
-      color: #f5d78b;
-      margin-bottom: 7px;
-      font-size: 18px;
-    }
-
-    .card p {
-      color: #f1f5f9;
-      font-size: 15px;
-    }
-
-    .tag {
-      display: inline-block;
-      background: #ffffff18;
-      border: 1px solid #ffffff55;
-      border-radius: 30px;
-      padding: 5px 13px;
-      margin: 4px;
-      font-size: 13px;
-      transition: .3s;
-    }
-
-    .tag:hover {
-      background: #d4af3733;
-      border-color: #e5c46b;
-      transform: scale(1.05);
-    }
-
-    /* Footer */
-
-    footer {
-      text-align: center;
-      padding: 22px 15px;
-      background: linear-gradient(135deg, #090e0c, #17251c);
-      border-top: 1px solid #d4af3755;
-      color: #bdc8bf;
-      font-size: 14px;
-    }
-
-    footer strong {
-      color: #e5c46b;
-    }
-
-    /* Back to Top */
-
-    .top-button {
-      position: fixed;
-      right: 16px;
-      bottom: 16px;
-      width: 43px;
-      height: 43px;
-      border-radius: 50%;
-      border: 1px solid #e5c46b;
-      background: #172b24;
-      color: #e5c46b;
-      font-size: 22px;
-      cursor: pointer;
-      display: none;
-      z-index: 99;
-    }
-
-    .top-button:hover {
-      background: #24553b;
-    }
-
-    /* Animations */
-
-    @keyframes appear {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @keyframes float {
-      from { transform: translate(0, 0); }
-      to { transform: translate(30px, 25px); }
-    }
-
-    /* Mobile Responsive */
-
-    @media (max-width: 600px) {
-      header {
-        min-height: 43vh;
-        padding: 35px 15px;
-      }
-
-      .hero h1 {
-        font-size: 35px;
-      }
-
-      .hero h2 {
-        font-size: 18px;
-      }
-
-      .hero p {
-        font-size: 13px;
-      }
-
-      section {
-        padding: 20px 15px;
-        margin: 15px 0;
-      }
-
-      section h2 {
-        font-size: 22px;
-      }
-
-      .card-grid {
-        grid-template-columns: 1fr;
-        gap: 11px;
-      }
-
-      .card {
-        padding: 15px;
-      }
-
-      nav {
-        padding: 8px 4px;
-      }
-
-      nav a {
-        margin: 5px 7px;
-        font-size: 13px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
-      }
-    }
-  </style>
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="hero">
+<header>
+<div class="hero-content">
 
-      <div class="hero-label">ব্যক্তিগত ওয়েবসাইট</div>
+<img src="photo.jpg" alt="Anayath Ullah Shawon" class="profile-img">
 
-      <h1>Anayath Ullah Shawon</h1>
+<h1>এনায়েত উল্লাহ সাওন</h1>
 
-      <h2>আমার ব্যক্তিগত পরিচিতি ও প্রোফাইল</h2>
+<p class="subtitle">ANAYATH ULLAH SHAWON</p>
 
-      <p>শিক্ষার্থী | Technology Enthusiast | Football Lover</p>
+<p class="subtitle">
+শিক্ষার্থী • ফুটবলপ্রেমী • প্রযুক্তি অনুরাগী
+</p>
 
-    </div>
-  </header>
+<div class="hero-tag">
+PERSONAL PROFILE • 2026
+</div>
 
-  <nav>
-    <a href="#about">আমার পরিচয়</a>
-    <a href="#education">শিক্ষাজীবন</a>
-    <a href="#interests">আমার আগ্রহ</a>
-    <a href="#football">ফুটবল</a>
-  </nav>
+</div>
+</header>
 
-  <main>
+<nav>
+<a href="#about">পরিচয়</a>
+<a href="#education">শিক্ষাজীবন</a>
+<a href="#subjects">পড়াশোনা</a>
+<a href="#sports">ফুটবল</a>
+<a href="#projects">প্রকল্প</a>
+<a href="#goals">লক্ষ্য</a>
+</nav>
 
-    <!-- About Section -->
+<div class="container">
 
-    <section id="about">
+<section class="s1" id="about">
+<h2>১. ব্যক্তিগত পরিচয়</h2>
 
-      <h2>আমার পরিচয়</h2>
+<div class="item">
+<p><strong>নাম:</strong> এনায়েত উল্লাহ সাওন</p>
+<p><strong>ইংরেজি নাম:</strong> Anayath Ullah Shawon</p>
+<p><strong>বর্তমান শিক্ষাপ্রতিষ্ঠান:</strong> Border Guard Public School and College, Sylhet</p>
+<p><strong>বিভাগ:</strong> মানবিক</p>
+<p><strong>সেকশন:</strong> D</p>
+<p><strong>রোল:</strong> 379</p>
+<p><strong>পরিচয়:</strong> শিক্ষার্থী</p>
+</div>
 
-      <div class="card">
+<p>
+আমি এনায়েত উল্লাহ সাওন। পড়াশোনা, প্রযুক্তি,
+ফুটবল এবং ডিজিটাল বিষয়বস্তু তৈরির প্রতি আমার
+আগ্রহ রয়েছে। নতুন কিছু শেখা, নিজের দক্ষতা
+বৃদ্ধি করা এবং প্রযুক্তির মাধ্যমে নতুন কিছু তৈরি
+করতে আমি পছন্দ করি।
+</p>
+</section>
 
-        <h3>এনায়েত উল্লাহ শাওন</h3>
+<section class="s2" id="education">
+<h2>২. শিক্ষাজীবন</h2>
 
-        <p>
-          আসসালামু আলাইকুম। আমি এনায়েত উল্লাহ সাওন!
-          আমি বাংলাদেশের একজন শিক্ষার্থী।
-          নতুন কিছু শেখা, প্রযুক্তি সম্পর্কে জানা
-          এবং নিজের দক্ষতা বিকাশে আগ্রহী।
-          এটি আমার ব্যক্তিগত ওয়েবসাইট।
-        </p>
+<div class="item">
+<h3>প্রাথমিক শিক্ষা</h3>
+<p><strong>প্রতিষ্ঠান:</strong> গজারিয়া সরকারি প্রাথমিক বিদ্যালয়</p>
+<p>জামালগঞ্জ, সুনামগঞ্জ।</p>
+  <p>পরিক্ষার বছর: 2019 </p>
+  <p>PSC: 4.00 </p>
+</div>
 
-      </div>
+<div class="item">
+<h3>মাধ্যমিক শিক্ষা</h3>
+<p><strong>প্রতিষ্ঠান:</strong> আলাউদ্দিন মেমোরিয়াল উচ্চ বিদ্যালয়</p>
+<p>জামালগঞ্জ, সুনামগঞ্জ।</p>
+<p><strong>এসএসসি:</strong> ২০২৫</p>
+<p><strong>জিপিএ:</strong> ৩.৬১</p>
+</div>
 
-    </section>
+<div class="item">
+<h3>উচ্চমাধ্যমিক শিক্ষা</h3>
+<p><strong>প্রতিষ্ঠান:</strong> Border Guard Public School and College, Sylhet</p>
+<p><strong>বিভাগ:</strong> মানবিক</p>
+<p><strong>সেকশন:</strong> D</p>
+<p><strong>রোল:</strong> 379</p>
+<p><strong>এইচএসসি:</strong> ২০২৭ পরীক্ষার্থী</p>
+</div>
 
-    <!-- Education Section -->
+<div class="item">
+<h3>শ্রেণিভিত্তিক শিক্ষাজীবনের ইতিহাস</h3>
+<ul>
+<li>২০১৯ — পঞ্চম শ্রেণি</li>
+<li>২০২০ — ষষ্ঠ শ্রেণি</li>
+<li>২০২১ — সপ্তম শ্রেণি</li>
+<li>২০২২ — অষ্টম শ্রেণি</li>
+<li>২০২৩ — নবম শ্রেণি</li>
+<li>২০২৪ — দশম শ্রেণি</li>
+</ul>
+</div>
 
-    <section id="education">
+<div class="item">
+<p><strong>কলেজ কোড:</strong> 1018</p>
+<p><strong>কলেজের পরিচিতি:</strong> BGPSC, Sylhet</p>
+</div>
+</section>
 
-      <h2>আমার শিক্ষাজীবন</h2>
+<section class="s3" id="subjects">
+<h2>৩. পছন্দের বিষয় ও পড়াশোনা</h2>
 
-      <div class="card-grid">
+<div class="item">
+<h3>প্রিয় বিষয়</h3>
+<ul>
+<li>তথ্য ও যোগাযোগ প্রযুক্তি (ICT)</li>
+<li>সমাজবিজ্ঞান</li>
+<li>ইসলামের ইতিহাস ও সংস্কৃতি</li>
+<li>অর্থনীতি</li>
+<li>পৌরনীতি ও সুশাসন</li>
+</ul>
+</div>
 
-        <div class="card">
-          <h3>বর্তমান শিক্ষাপ্রতিষ্ঠান</h3>
-          <p>Border Guard Public School and College, Sylhet</p>
-          <p>শ্রেণি: দ্বাদশ</p>
-          <p>শাখা: D</p>
-          <p>রোল: ৩৭৯</p>
-          <p>HSC পরীক্ষার্থী: ২০২৭</p>
-        </div>
+<div class="item">
+<h3>প্রিয় ICT বিষয়</h3>
+<ul>
+<li>HTML</li>
+<li>ওয়েবসাইট তৈরি</li>
+<li>সংখ্যা পদ্ধতি</li>
+<li>ডেটাবেজ</li>
+<li>কৃত্রিম বুদ্ধিমত্তা</li>
+<li>রোবোটিক্স</li>
+<li>ভার্চুয়াল রিয়েলিটি</li>
+</ul>
+</div>
 
-        <div class="card">
-          <h3>মাধ্যমিক শিক্ষা</h3>
-          <p>পরীক্ষার বছর: ২০২৫</p>
-          <p>GPA: 3.61</p>
-        </div>
+<div class="item">
+<h3>সমাজবিজ্ঞান</h3>
+<p>প্রিয় অধ্যায়: প্রথম পত্রের পঞ্চম অধ্যায় — সামাজিক প্রতিষ্ঠান।</p>
+</div>
 
-        <div class="card">
-          <h3>পূর্ববর্তী বিদ্যালয়</h3>
-          <p>আলাউদ্দিন মেমোরিয়াল উচ্চ বিদ্যালয়</p>
-          <p>জামালগঞ্জ, সুনামগঞ্জ</p>
-        </div>
+<div class="item">
+<h3>প্রিয় শিক্ষক</h3>
+<p><strong>রাকিবুর রহমান মোল্লা স্যার</strong></p>
+<p>ICT Lecturer</p>
+<p>Border Guard Public School and College, Sylhet.</p>
+</div>
 
-        <div class="card">
-          <h3>প্রাথমিক শিক্ষা</h3>
-          <p>গজারিয়া সরকারি প্রাথমিক বিদ্যালয়</p>
-          <p>পরীক্ষার বছর: ২০২০ </p>
-          <p>GPA: 4.00 </p>
-          <p>জামালগঞ্জ, সুনামগঞ্জ</p>
-        </div>
+<div class="item">
+<h3>বিশ্বস্ত শিক্ষক</h3>
+<p>শাহাদাত হুসেইন স্যার — সমাজবিজ্ঞান প্রভাষক।</p>
+</div>
+</section>
 
-      </div>
+<section class="s4" id="sports">
+<h2>৪. ফুটবল ও খেলাধুলা</h2>
 
-    </section>
+<div class="item">
+<h3>প্রিয় ফুটবল দল</h3>
+<ul>
+<li>FC Barcelona</li>
+<li>Argentina National Football Team</li>
+</ul>
+</div>
 
-    <!-- Interests Section -->
+<div class="item">
+<h3>প্রিয় ফুটবলার</h3>
+<p>Lionel Messi</p>
+</div>
 
-    <section id="interests">
+<div class="item">
+<h3>খেলায় নিজের অবস্থান</h3>
+<ul>
+<li>Center Back (CB)</li>
+<li>Left Back (LB)</li>
+<li>খেলার পছন্দের পা: ডান পা</li>
+<li>খেলার ধরন: রক্ষণাত্মক</li>
+</ul>
+</div>
 
-      <h2>আমার আগ্রহ ও পছন্দ</h2>
+<div class="item">
+<h3>ফুটবলের প্রতি আগ্রহ</h3>
+<p>
+ফুটবল খেলা, ম্যাচ দেখা, দল গঠন এবং
+ফুটবল টুর্নামেন্ট আয়োজনের প্রতি আমার আগ্রহ রয়েছে।
+</p>
+</div>
+</section>
 
-      <div class="card-grid">
+<section class="s5" id="projects">
+<h2>৫. আমার প্রকল্প ও কার্যক্রম</h2>
 
-        <div class="card">
-          <h3>ICT</h3>
-          <p>
-            Information and Communication Technology
-            আমার পছন্দের বিষয়গুলোর মধ্যে অন্যতম।
-          </p>
-        </div>
+<div class="item">
+<h3>Gozaria Sports</h3>
+<p>
+Gozaria Sports একটি ক্রীড়াভিত্তিক উদ্যোগ।
+স্থানীয় ফুটবল কার্যক্রম, টুর্নামেন্ট,
+খেলার ফলাফল এবং খেলাধুলার আপডেট
+প্রকাশের সঙ্গে এই উদ্যোগটি সম্পর্কিত।
+</p>
+</div>
 
-        <div class="card">
-          <h3>HTML</h3>
-          <p>
-            HTML শেখা এবং নিজের ওয়েবসাইট তৈরি করতে
-            আমার ভালো লাগে।
-          </p>
-        </div>
+<div class="item">
+<h3>Mini Football Tournament</h3>
+<p>Mini Football Tournament 2026 — Season 2</p>
+<p>ফুটবল টুর্নামেন্ট আয়োজন ও ফলাফল প্রকাশের কার্যক্রম।</p>
+</div>
 
-        <div class="card">
-          <h3>প্রযুক্তি</h3>
-          <p>
-            আধুনিক প্রযুক্তি ও ডিজিটাল উন্নয়ন
-            সম্পর্কে জানতে আমি আগ্রহী।
-          </p>
-        </div>
+<div class="item">
+<h3>eFootball Tournament</h3>
+<p>BGPSC Section D — Season 1 eFootball Tournament</p>
+<p>কলেজভিত্তিক ই-ফুটবল প্রতিযোগিতার পরিকল্পনা।</p>
+</div>
 
-      </div>
+<div class="item">
+<h3>ওয়েবসাইট তৈরি</h3>
+<p>
+HTML, CSS এবং GitHub ব্যবহার করে
+নিজস্ব ওয়েবসাইট তৈরি ও প্রকাশের প্রতি আগ্রহী।
+</p>
+</div>
+</section>
 
-      <div style="margin-top:15px;">
-        <span class="tag">ICT</span>
-        <span class="tag">HTML</span>
-        <span class="tag">Web Development</span>
-        <span class="tag">Technology</span>
-        <span class="tag">Learning</span>
-      </div>
+<section class="s6">
+<h2>৬. ডিজিটাল কনটেন্ট ও সামাজিক মাধ্যম</h2>
 
-    </section>
+<div class="item">
+<h3>TikTok</h3>
+<p>
+নিজের ছবি, ভিডিও এবং নিজস্ব কণ্ঠে তৈরি
+ডিজিটাল কনটেন্ট প্রকাশ করতে পছন্দ করি।
+</p>
+</div>
 
-    <!-- Football Section -->
+<div class="item">
+<h3>কনটেন্ট তৈরির আগ্রহ</h3>
+<ul>
+<li>ছবি ও ভিডিও তৈরি</li>
+<li>নিজস্ব কণ্ঠে ভিডিও</li>
+<li>ভিডিও সম্পাদনা</li>
+<li>ডিজিটাল কনটেন্ট প্রকাশ</li>
+<li>অনলাইন উপস্থিতি বৃদ্ধি</li>
+</ul>
+</div>
+</section>
 
-    <section id="football">
+<section class="s7">
+<h2>৭. প্রযুক্তি ও ডিজিটাল দক্ষতা</h2>
 
-      <h2>ফুটবল সম্পর্কিত পছন্দ</h2>
+<ul>
+<li>HTML শেখা ও ব্যবহার</li>
+<li>CSS সম্পর্কে আগ্রহ</li>
+<li>ওয়েবপেজ তৈরি</li>
+<li>GitHub ব্যবহার</li>
+<li>GitHub Pages-এ ওয়েবসাইট প্রকাশ</li>
+<li>ইন্টারনেট ও ডিজিটাল প্রযুক্তি</li>
+<li>কৃত্রিম বুদ্ধিমত্তা সম্পর্কে আগ্রহ</li>
+<li>অনলাইন তথ্য অনুসন্ধান</li>
+</ul>
+</section>
 
-      <div class="card-grid">
+<section class="s8">
+<h2>৮. কলেজ ও নেতৃত্ব</h2>
 
-        <div class="card">
-          <h3>প্রিয় ক্লাব</h3>
-          <p>FC Barcelona</p>
-        </div>
+<div class="item">
+<p><strong>প্রতিষ্ঠান:</strong> Border Guard Public School and College, Sylhet</p>
+<p><strong>বর্তমান সেকশন:</strong> D</p>
+<p><strong>রোল:</strong> 379</p>
+</div>
 
-        <div class="card">
-          <h3>প্রিয় জাতীয় দল</h3>
-          <p>Argentina</p>
-        </div>
+<div class="item">
+<h3>সেকশনভিত্তিক পরিচয়</h3>
+<p>
+পূর্বে Section D-এর ক্যাপ্টেন হিসেবে দায়িত্ব পালন করেছি।
+পরবর্তীতে Section F-এ ছিলাম। এই ১৪/১৫ মাসের নেতৃত্বের অভিজ্ঞতা আমাকে নতুন কিছু শিখিয়েছে। 
+</p>
+</div>
+</section>
 
-        <div class="card">
-          <h3>প্রিয় ফুটবলার</h3>
-          <p>Lionel Messi</p>
-        </div>
+<section class="s9">
+<h2>৯. আমার আগ্রহ ও পছন্দ</h2>
 
-        <div class="card">
-          <h3>খেলার পজিশন</h3>
-          <p>Centre Back (CB) / Left Back (LB)</p>
-        </div>
+<ul>
+<li>HTML ও ওয়েবসাইট তৈরি</li>
+<li>নতুন প্রযুক্তি শেখা</li>
+<li>ফুটবল খেলা ও দেখা</li>
+<li>Barcelona ও Argentina সমর্থন</li>
+<li>Lionel Messi-র খেলা দেখা</li>
+<li>ডিজিটাল কনটেন্ট তৈরি</li>
+<li>সামাজিক ও ক্রীড়া কার্যক্রম</li>
+<li>নতুন দক্ষতা অর্জন</li>
+</ul>
+</section>
 
-      </div>
+<section class="s10" id="goals">
+<h2>১০. ভবিষ্যৎ পরিকল্পনা ও লক্ষ্য</h2>
 
-    </section>
+<div class="item">
+<h3>শিক্ষাগত লক্ষ্য</h3>
+<p>উচ্চমাধ্যমিক পড়াশোনা সফলভাবে সম্পন্ন করা এবং উচ্চশিক্ষার পথে এগিয়ে যাওয়া।</p>
+</div>
 
-  </main>
+<div class="item">
+<h3>প্রযুক্তিগত লক্ষ্য</h3>
+<p>HTML, CSS, ওয়েব ডেভেলপমেন্ট এবং আধুনিক প্রযুক্তিতে দক্ষতা অর্জন করা।</p>
+</div>
 
-  <footer>
+<div class="item">
+<h3>ক্রীড়া লক্ষ্য</h3>
+<p>ফুটবলের সঙ্গে যুক্ত থাকা এবং স্থানীয় ক্রীড়া কার্যক্রমে অবদান রাখা।</p>
+</div>
 
-    <p>
-      © <span id="year"></span>
-      <strong>Anayath Ullah Shawon</strong>
-    </p>
+<div class="item">
+<h3>ব্যক্তিগত লক্ষ্য</h3>
+<p>নিজেকে দক্ষ, দায়িত্বশীল ও আত্মনির্ভরশীল হিসেবে গড়ে তোলা।</p>
+</div>
+</section>
 
-    <p>ব্যক্তিগত ওয়েবসাইট | বাংলাদেশ</p>
+<section class="s1">
+<h2>১১. আমার সম্পর্কে</h2>
 
-  </footer>
+<p>
+আমি বিশ্বাস করি, শেখার কোনো শেষ নেই।
+প্রযুক্তি, শিক্ষা, খেলাধুলা এবং সৃজনশীল
+কাজের মাধ্যমে প্রতিনিয়ত নতুন কিছু
+শেখা ও নিজের উন্নতি করাই আমার লক্ষ্য।
+</p>
+</section>
 
-  <button class="top-button" id="topButton" aria-label="উপরে যান">↑</button>
+</div>
 
-  <script>
+<footer>
 
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+<p class="footer-name">ANAYATH ULLAH SHAWON</p>
 
-    const topButton = document.getElementById("topButton");
+<div class="footer-line"></div>
 
-    window.addEventListener("scroll", () => {
-      topButton.style.display =
-        window.scrollY > 250 ? "block" : "none";
-    });
+<p>Border Guard Public School and College, Sylhet</p>
 
-    topButton.addEventListener("click", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-      });
-    });
+<p>Section D | Roll 379</p>
 
-  </script>
+<p>© 2026 Anayath Ullah Shawon. All Rights Reserved  |  BCPSCian_25/26</p>
+
+</footer>
 
 </body>
 </html>
